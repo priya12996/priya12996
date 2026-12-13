@@ -16,7 +16,7 @@
 - 🔭 Currently building **[Automated API Testing](https://github.com/priya12996/automated-api-testing-gemini-ai)** — AI-generated API tests anyone can run from one dashboard
 - 🌱 Learning **deep learning** and building practical AI/ML + web projects
 - 💬 Ask me about **Python, Java, React/Node.js, FastAPI and ML**
-- 📫 Reach me at **priyabhartikomal21@gmail.com**
+- 📫 Reach me at **priyabhartikomal@gmail.com**
 - ⚡ Fun fact: I love turning struggles into working software
 
 ## 🚀 Featured project — try it live
