@@ -1,31 +1,81 @@
-
-
 <h1 align="center">Hi 👋, I'm Priya Bharti</h1>
-<h3 align="center">A machine learning engineer from India.</h3>
-<img align="right" alt="coding" width="400" src="https://media.tenor.com/IF2JdxzmyN4AAAAj/coding-girl.gif"> </img>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=priya12996&label=Profile%20views&color=0e75b6&style=flat" alt="priya12996" /> </p>
-
+<p align="center">
+  <a href="https://github.com/priya12996">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=B.Tech+CSE+%E2%80%A2+Class+of+2027;Python+%7C+Web+Development+%7C+AI%2FML;I+build+tools+anyone+can+use;Open+to+Delhi+NCR+internships" alt="Priya Bharti — B.Tech CSE 2027, Python, Web Development, AI/ML" />
+  </a>
 </p>
 
-- 🔭 I’m currently working on **"Gramverse"**
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=priya12996&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <a href="https://automated-api-testing.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-Automated%20API%20Testing-brightgreen?style=flat&logo=render" alt="Live demo" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-Delhi%20NCR%20Internships-blue?style=flat" alt="Open to Delhi NCR internships" />
+</p>
 
-- 🌱 I’m currently learning **deep learning concepts.**
+- 🎓 Final-year **B.Tech CSE** student (graduating **2027**), based in Bijnor, Uttar Pradesh — willing to relocate to **Delhi NCR**
+- 🔭 Currently building **[Automated API Testing](https://github.com/priya12996/automated-api-testing-gemini-ai)** — AI-generated API tests anyone can run from one dashboard
+- 🌱 Learning **deep learning** and building practical AI/ML + web projects
+- 💬 Ask me about **Python, Java, React/Node.js, FastAPI and ML**
+- 📫 Reach me at **priyabhartikomal21@gmail.com**
+- ⚡ Fun fact: I love turning struggles into working software
 
-- 💬 Ask me about **python and java.**
+## 🚀 Featured project — try it live
 
-- 📫 How to reach me **priyabhartikomal@gmail.com**
+### [Automated API Testing (Gemini AI)](https://github.com/priya12996/automated-api-testing-gemini-ai) · [▶ Live demo](https://automated-api-testing.onrender.com)
 
-- ⚡ Fun fact **I love to do struggles.**
+Describe an API in plain words (or import an OpenAPI / Postman file) and it generates test cases with Google Gemini, runs them against the real API, and explains failures in simple language — with a built-in generator fallback, a 10-second one-click demo, pytest export, run history and an EN/हिंदी interface.
 
-<h3 align="left">Connect with me:</h3>
+> Free-tier hosting: the first visit after idle may take ~1 minute to wake up.
+
+## 📌 More projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| [Deep Packet Inspection](https://github.com/priya12996/Deep_Packet_Inspection) | Analyzes network packets, identifies protocols and monitors traffic for security/performance insights | C++ |
+| [GramVerse](https://github.com/priya12996/GramVerse) | Community-focused web platform with frontend + backend | JavaScript |
+| [HealthMate](https://github.com/priya12996/HealthMate) | Health-focused web application | JavaScript |
+| [Crop Recommendation Model](https://github.com/priya12996/crop_recommendation_model) | ML model that recommends crops | Python |
+| [Disease Detection ML Model](https://github.com/priya12996/disease_detection_ml-model) | Machine-learning disease detection notebook | Jupyter / Python |
+| [Stock Prediction using ML](https://github.com/priya12996/stock_prediction_using-_ml) | Stock prediction with machine learning | Jupyter / Python |
+| [Waste Management System](https://github.com/priya12996/Waste-management-System) | Waste management system project | — |
+
+## 🛠️ Languages and tools
+
 <p align="left">
-<a href="https://linkedin.com/in/priya-bharti-389856282" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="priya-bharti-389856282" height="30" width="40" /></a>
-<a href="https://kaggle.com/priyabharti78yhun" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="priyabharti78yhun" height="30" width="40" /></a>
-<a href="https://instagram.com/priya_10_73" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="priya_10_73" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/priyabhartikomal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="priyabhartikomal" height="30" width="40" /></a>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
+  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/></a>
+  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/></a>
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/></a>
+  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/></a>
+  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/></a>
+  <a href="https://expressjs.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express" width="40" height="40"/></a>
+  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original-wordmark.svg" alt="Flask" width="40" height="40"/></a>
+  <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40"/></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="Git" width="40" height="40"/></a>
+  <a href="https://github.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original-wordmark.svg" alt="GitHub" width="40" height="40"/></a>
+  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>   </p>
+## 📊 GitHub stats
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=priya12996&show_icons=true&theme=default&hide_border=true" alt="Priya's GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priya12996&layout=compact&theme=default&hide_border=true" alt="Top languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=priya12996&theme=default&hide_border=true" alt="GitHub streak" />
+</p>
+
+## 🤝 Connect with me
+
+<p align="left">
+  <a href="https://linkedin.com/in/priya-bharti-389856282" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+  <a href="https://kaggle.com/priyabharti78yhun" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="Kaggle" height="30" width="40" /></a>
+  <a href="https://instagram.com/priya_10_73" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
+  <a href="https://www.leetcode.com/priyabhartikomal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" /></a>
+</p>
+
+<p align="center"><i>⭐ If a project helped you, a star means a lot. Thanks for visiting!</i></p>
