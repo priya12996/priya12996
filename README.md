@@ -27,17 +27,23 @@ Describe an API in plain words (or import an OpenAPI / Postman file) and it gene
 
 > Free-tier hosting: the first visit after idle may take ~1 minute to wake up.
 
-## 📌 More projects
+## 📌 All projects
 
-| Project | What it is | Tech |
-|---|---|---|
-| [Deep Packet Inspection](https://github.com/priya12996/Deep_Packet_Inspection) | Analyzes network packets, identifies protocols and monitors traffic for security/performance insights | C++ |
-| [GramVerse](https://github.com/priya12996/GramVerse) | Community-focused web platform with frontend + backend | JavaScript |
-| [HealthMate](https://github.com/priya12996/HealthMate) | Health-focused web application | JavaScript |
-| [Crop Recommendation Model](https://github.com/priya12996/crop_recommendation_model) | ML model that recommends crops | Python |
-| [Disease Detection ML Model](https://github.com/priya12996/disease_detection_ml-model) | Machine-learning disease detection notebook | Jupyter / Python |
-| [Stock Prediction using ML](https://github.com/priya12996/stock_prediction_using-_ml) | Stock prediction with machine learning | Jupyter / Python |
-| [Waste Management System](https://github.com/priya12996/Waste-management-System) | Waste management system project | — |
+| Project | What it is | Tech | Status |
+|---|---|---|---|
+| [Automated API Testing](https://github.com/priya12996/automated-api-testing-gemini-ai) | Describe an API in plain words — Gemini generates tests, runs them against the real API and explains failures in simple EN/हिंदी | Python · Flask · Gemini AI | 🟢 [Live](https://automated-api-testing.onrender.com) |
+| [GramVerse](https://github.com/priya12996/GramVerse) | Village-governance platform: complaints, infrastructure map, crop health, water/electricity and a community hub, with email-OTP auth and Hindi toggle | React · Vite · FastAPI · SQLAlchemy | Upgraded — deploy pending |
+| [HealthMate](https://github.com/priya12996/HealthMate) | Health app: doctors & appointments, hospitals, symptom checker, diet plans, chatbot and BMI/water/period trackers | React · Node.js · Express · Firebase · ML | Upgrade in progress |
+| Agriculture Dashboard 🔒 | Farmer dashboard: crop/fertilizer/pesticide/irrigation advice, live weather and plant-disease help *(private repo)* | Python · Flask · JavaScript | Upgraded — deploy pending |
+| [Crop Recommendation Model](https://github.com/priya12996/crop_recommendation_model) | Recommends the top-3 crops from temperature, humidity and rainfall, with confidence bars and weather auto-fill | Python · Flask · scikit-learn | Upgraded — deploy pending |
+| [Disease Detection ML Model](https://github.com/priya12996/disease_detection_ml-model) | Identifies 15 pepper/potato/tomato leaf diseases from a photo (MobileNetV2) with treatment info in EN/हिंदी | Python · FastAPI · TensorFlow/Keras | Upgraded — deploy pending |
+| [FUTURE_ML_1 — Sales Forecasting](https://github.com/priya12996/FUTURE_ML_1) | Sales-forecasting dashboard: actual vs predicted, next-30-days forecast and honest MAE/R² metrics | Python · scikit-learn · JavaScript | Upgraded — deploy pending |
+| [Stock Prediction using ML](https://github.com/priya12996/stock_prediction_using-_ml) | Stock-price prediction with machine learning, being rebuilt with a corrected time-series pipeline and chart UI | Python · scikit-learn | Upgrade in progress |
+| [ml_Google — Taxi Fare Estimator](https://github.com/priya12996/ml_Google) | Google ML Crash Course project, finished properly: trained fare model (MAE $1.13, R² 0.968) + interactive fare estimator | Python · Jupyter · JavaScript | Upgraded — deploy pending |
+| [Deep Packet Inspection](https://github.com/priya12996/Deep_Packet_Inspection) | C++17 pcap analyzer (protocols, flows, TLS SNI) with a web dashboard and in-browser pcap upload analysis | C++ · JavaScript | Upgraded — deploy pending |
+| [Waste Management System](https://github.com/priya12996/Waste-management-System) | Waste-management project — currently being built out | — | Upgrade in progress |
+
+> 🚧 I'm upgrading every project above and deploying them one by one. "Deploy pending" means the upgraded code is pushed and the live deployment is next — live links will appear here as each one goes up.
 
 ## 🛠️ Languages and tools
 
@@ -45,7 +51,9 @@ Describe an API in plain words (or import an OpenAPI / Postman file) and it gene
   <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
   <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/></a>
   <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/></a>
+  <a href="https://isocpp.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/></a>
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/></a>
   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/></a>
   <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/></a>
@@ -56,6 +64,7 @@ Describe an API in plain words (or import an OpenAPI / Postman file) and it gene
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="Git" width="40" height="40"/></a>
   <a href="https://github.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original-wordmark.svg" alt="GitHub" width="40" height="40"/></a>
   <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/></a>
+  <a href="https://vercel.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" alt="Vercel" width="40" height="40"/></a>
 </p>
 
 ## 📊 GitHub stats
