@@ -13,7 +13,7 @@
 </p>
 
 - 🎓 Final-year **B.Tech CSE** student (graduating **2027**), based in Bijnor, Uttar Pradesh — willing to relocate to **Delhi NCR**
-- 🔭 Currently building **[Automated API Testing](https://github.com/priya12996/automated-api-testing-gemini-ai)** — AI-generated API tests anyone can run from one dashboard
+- 🔭 Currently building **[GramVerse](https://github.com/priya12996/GramVerse)** — a real-user village-services platform (live, English UI) and **[Automated API Testing](https://github.com/priya12996/automated-api-testing-gemini-ai)**
 - 🌱 Learning **deep learning** and building practical AI/ML + web projects
 - 💬 Ask me about **Python, Java, React/Node.js, FastAPI and ML**
 - 📫 Reach me at **priyabhartikomal@gmail.com**
@@ -27,13 +27,19 @@ Describe an API in plain words (or import an OpenAPI / Postman file) and it gene
 
 > Free-tier hosting: the first visit after idle may take ~1 minute to wake up.
 
+### [GramVerse — Village Digital Twin](https://github.com/priya12996/GramVerse) · [▶ Live demo](https://gram-verse-iota.vercel.app)
+
+A full-stack platform built for real villagers, with a classy English dashboard (deep green + ivory + gold) and working Digital Twin cards that show live data. Citizens sign up with a real email OTP, file complaints with a photo and location, support each other's complaints and discuss updates; panchayat/admin users publish notices and update complaint status. Everyday tools include Bijnor weather alerts, government schemes with official links, important helpline numbers, a crop calendar, a village marketplace, a power & water outage board, Lost & Found and an opt-in blood-donor directory — all backed by a FastAPI API and Postgres database, with a map of 56 real OpenStreetMap places around Bijnor.
+
+> Backend on free-tier Render: the first request after idle may take ~1 minute to wake up; the app shows a clear "server is waking up" message and retries automatically.
+
 ## 📌 All projects
 
 | Project | What it is | Tech | Status |
 |---|---|---|---|
 | [Automated API Testing](https://github.com/priya12996/automated-api-testing-gemini-ai) | Describe an API in plain words — Gemini generates tests, runs them against the real API and explains failures in simple EN/हिंदी | Python · Flask · Gemini AI | 🟢 [Live](https://automated-api-testing.onrender.com) |
-| [GramVerse](https://github.com/priya12996/GramVerse) | Village-governance platform: complaints, infrastructure map, crop health, water/electricity and a community hub, with email-OTP auth and Hindi toggle | React · Vite · FastAPI · SQLAlchemy | 🟢 [Live](https://gram-verse-iota.vercel.app) — frontend + FastAPI backend ([API](https://gramverse-api.onrender.com/health)) + Postgres live; real email-OTP signup (OTP delivered to the user's inbox via Brevo) + recruiter demo login; map shows 56 real OpenStreetMap places around Bijnor and 7 registered Bijnor-district villages |
-| [HealthMate](https://github.com/priya12996/HealthMate) | Health app: doctors & appointments, hospitals, symptom checker (JS Naive Bayes), diet plans, chatbot, trackers, Hindi toggle, demo mode | React · Node.js · Express · Firebase | 🟢 [Live](https://health-mate-roan.vercel.app) |
+| [GramVerse](https://github.com/priya12996/GramVerse) | Real-user village platform: classy English dashboard, working Digital Twin cards with live data, complaints with photo/support/discussion + status tracking, weather alerts, government schemes, helplines, crop calendar, village marketplace, outage board, Lost & Found, blood-donor directory | React · Vite · FastAPI · SQLAlchemy · Postgres | 🟢 [Live](https://gram-verse-iota.vercel.app) — frontend + FastAPI backend ([API](https://gramverse-api.onrender.com/health)) + Neon Postgres live; real email-OTP signup via Brevo; 56 real OpenStreetMap places + 7 registered Bijnor-district villages |
+| [HealthMate](https://github.com/priya12996/HealthMate) | Health app: doctors & appointments with real email-OTP verification, nearby hospitals (OpenStreetMap), symptom checker (JS Naive Bayes), diet plans, chatbot, trackers, Hindi toggle | React · Node.js · Express · Postgres | 🟢 [Live](https://health-mate-roan.vercel.app) — appointments saved in a real Neon Postgres database |
 | Agriculture Dashboard 🔒 | Farmer dashboard: crop/fertilizer/pesticide/irrigation advice, live weather and plant-disease help *(private repo)* | Python · Flask · JavaScript | 🟢 [Live](https://agriculture-dashboard-psi.vercel.app) |
 | [Crop Recommendation Model](https://github.com/priya12996/crop_recommendation_model) | Recommends the top-3 crops from temperature, humidity and rainfall, with confidence bars and weather auto-fill | Python · Flask · scikit-learn | 🟢 [Live](https://crop-recommendation-model.vercel.app) |
 | [Disease Detection ML Model](https://github.com/priya12996/disease_detection_ml-model) | Identifies 17 pepper/potato/tomato leaf diseases from a photo (MobileNetV2) with treatment info in EN/हिंदी | Python · FastAPI · TensorFlow/Keras | 🟢 [Live](https://disease-detection-ml-model.vercel.app) (demo mode) |
@@ -43,7 +49,7 @@ Describe an API in plain words (or import an OpenAPI / Postman file) and it gene
 | [Deep Packet Inspection](https://github.com/priya12996/Deep_Packet_Inspection) | C++17 pcap analyzer (protocols, flows, TLS SNI) with a web dashboard and in-browser pcap upload analysis | C++ · JavaScript | 🟢 [Live](https://deeppacketinspection.vercel.app) |
 | [Waste Management System](https://github.com/priya12996/Waste-management-System) | Civic waste app: pickup scheduling, Bijnor bin map, Hindi/English segregation guide + quiz, complaints, gamification | JavaScript · Leaflet · Vercel serverless | 🟢 [Live](https://waste-management-system-nine.vercel.app) |
 
-> ✅ Every project above is live — click **Live** to try it. Honest notes: GramVerse's backend + database are live and its dashboard shows real database numbers; signup OTP is delivered to the user's real email inbox, its map uses real OpenStreetMap places around Bijnor (no sample map points), and a clearly-labelled recruiter demo login is available. Disease Detection runs in labelled demo mode until its real model backend is deployed. Free-tier backends may take ~1 minute to wake on first visit.
+> ✅ Every project above is live — click **Live** to try it. Honest notes: GramVerse's backend + database are live and its dashboard shows real database numbers; signup OTP is delivered to the user's real email inbox, its map uses real OpenStreetMap places around Bijnor (no sample map points), and a clearly-labelled recruiter demo login is available. Mandi prices appear only once a data.gov.in API key is configured — no fake prices are shown meanwhile. Disease Detection runs in labelled demo mode until its real model backend is deployed. Free-tier backends may take ~1 minute to wake on first visit.
 
 ## 🛠️ Languages and tools
 
